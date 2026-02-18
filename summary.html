@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Summary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="summary-page">
+
+    <!-- Decorative Swirls -->
+    <img src="assets/swirl1.png" class="summary-swirl swirl-a">
+    <img src="assets/swirl2.png" class="summary-swirl swirl-b">
+
+    <div class="summary-wrapper">
+
+        <div class="summary-card">
+
+            <h2>Order Summary</h2>
+
+            <!-- CUSTOMER -->
+            <div class="summary-block">
+                <h3>Customer</h3>
+                <p><strong>Name:</strong> <span id="sum-name"></span></p>
+                <p><strong>Contact:</strong> <span id="sum-contact"></span></p>
+                <p><strong>Notes:</strong> <span id="sum-note"></span></p>
+            </div>
+
+            <!-- PRODUCT -->
+            <div class="summary-block">
+                <h3>Product Details</h3>
+                <p><strong>Product:</strong> <span id="sum-product"></span></p>
+                <p><strong>Flavor:</strong> <span id="sum-flavor"></span></p>
+                <p><strong>Size:</strong> <span id="sum-size"></span></p>
+            </div>
+
+            <!-- QUANTITY -->
+            <div class="summary-block">
+                <h3>Quantity</h3>
+                <input type="number" id="quantity" min="3" value="3">
+            </div>
+
+            <!-- PRICING -->
+            <div class="summary-block">
+                <h3>Pricing</h3>
+                <p><strong>Price per Piece:</strong> ₱<span id="pricePer"></span></p>
+                <p class="final-total">
+                    <strong>Total:</strong> ₱<span id="total"></span>
+                </p>
+            </div>
+
+            <!-- DISTRIBUTION -->
+            <div class="summary-block">
+                <h3>Flavor Distribution / Special Instructions</h3>
+                <textarea id="distributionNote"
+                    placeholder="Example:
+3 Chocolate
+3 Matcha
+Less sweet
+Extra chewy"></textarea>
+            </div>
+
+            <!-- BUTTON -->
+            <div class="align-right" style="margin-top:20px;">
+                <button onclick="submitOrder()" class="primary-btn">
+                    Submit Order
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

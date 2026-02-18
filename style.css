@@ -1,0 +1,609 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #FFF3F2;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* ---------- Container ---------- */
+
+.container {
+    text-align: center;
+    padding-top: 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    width: 110px;
+    margin-bottom: 10px;
+}
+
+/* ---------- Title ---------- */
+
+.title .light {
+    color: #cc8d8b;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.title .dark {
+    color: #3A160F;
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #3A160F;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* ---------- Images ---------- */
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.product-img {
+    width: 260px;        /* bigger */
+    margin: 0 -50px;     /* NEGATIVE margin pulls them together */
+    transition: 0.4s ease;
+    z-index: 2;
+}
+
+.product-img:first-child {
+    transform: rotate(-10deg);
+}
+
+.product-img:last-child {
+    transform: rotate(10deg);
+}
+
+.product-img:hover {
+    transform: scale(1.08);
+    z-index: 3;
+}
+/* ---------- Description ---------- */
+
+.description h2 {
+    color: #3A160F
+;
+    margin-bottom: 5px;
+}
+
+.description p {
+    color: #3A160F
+a;
+    opacity: 0.8;
+}
+
+/* ---------- Button ---------- */
+
+.primary-btn {
+    background: #3A160F
+;
+    color: rgb(135, 99, 99);
+    border: none;
+    padding: 14px 40px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: #cc8d8b;
+}
+
+/* ---------- Blobs ---------- */
+
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.25;
+    z-index: 0;
+}
+
+.blob-top {
+    width: 450px;
+    height: 450px;
+    background: #cc8d8b;
+    top: -150px;
+    right: -150px;
+}
+
+.blob-bottom {
+    width: 500px;
+    height: 500px;
+    background: #3A160F
+;
+    bottom: -200px;
+    left: -200px;
+}
+
+/* ---------- Swirls ---------- */
+
+.swirl {
+    position: absolute;
+    width: 120px;
+    opacity: 0.45;
+    animation: rotateSlow 30s linear infinite;
+    z-index: 1;
+}
+
+.swirl-1 {
+    top: 150px;
+    left: 80px;
+}
+
+.swirl-2 {
+    bottom: 120px;
+    right: 100px;
+}
+
+@keyframes rotateSlow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+.form-page {
+    background: #FFF3F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.form-wrapper {
+    background: white;
+    padding: 50px;
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(62, 28, 19, 0.15);
+}
+
+.form-wrapper h2 {
+    color: #3E1C13;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.form-wrapper input,
+.form-wrapper textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    border: 1px solid #e5d0cc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-wrapper input:focus,
+.form-wrapper textarea:focus {
+    border-color: #CC8D8B;
+    box-shadow: 0 0 0 3px rgba(204, 141, 139, 0.2);
+}
+
+.form-wrapper textarea {
+    resize: none;
+    height: 90px;
+}
+
+.primary-btn {
+    background: #3E1C13;
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: #54261a;
+    transform: translateY(-2px);
+}
+
+.align-right {
+    text-align: right;
+}
+.form-page {
+    background: #FFF3F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Swirls */
+
+.form-swirl {
+    position: absolute;
+    width: 180px;
+    opacity: 0.08; /* subtle */
+    animation: float 8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.swirl-a {
+    top: 10%;
+    left: 8%;
+    animation-delay: 0s;
+}
+
+.swirl-b {
+    bottom: 12%;
+    right: 10%;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(8deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+.product-page {
+    background: #FFF3F2;
+    padding: 60px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    color: #3A160F;
+    margin-bottom: 40px;
+}
+
+/* Tabs */
+
+.product-page {
+    background: #FFF3F2;
+    padding: 30px 60px 40px 60px;  /* reduced top padding */
+    position: relative;
+    overflow: hidden;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    color: #3A160F;
+    margin-bottom: 20px;
+}
+
+/* Tabs */
+
+.product-tabs {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tab {
+    margin: 0 20px;
+    font-size: 20px;
+    cursor: pointer;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.tab.active {
+    border-bottom: 2px solid #3A160F;
+    font-weight: 600;
+}
+
+/* Layout */
+
+.product-layout {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Flavor Grid (3 columns) */
+
+.flavor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 600px;
+}
+
+/* Flavor Card */
+
+.flavor-card {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.flavor-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.flavor-card p {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #3A160F;
+}
+
+.flavor-card:hover {
+    transform: translateY(-6px);
+}
+
+.flavor-card.active {
+    outline: 2px solid #3A160F;
+}
+
+/* Side Panel */
+
+.side-panel {
+    width: 250px;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.size-options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.size-option {
+    cursor: pointer;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+}
+
+.size-option.active {
+    border-bottom: 2px solid #3A160F;
+    font-weight: 600;
+}
+
+.quantity-section input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+}
+
+/* Swirls */
+
+.product-swirl {
+    position: absolute;
+    width: 200px;
+    opacity: 0.05;
+    animation: float 12s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.swirl-a {
+    top: 20%;
+    left: 5%;
+}
+
+.swirl-b {
+    bottom: 15%;
+    right: 5%;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(8deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+.flavor-details {
+    margin-bottom: 25px;
+    min-height: 80px;
+    transition: 0.3s ease;
+}
+
+.flavor-details h3 {
+    margin-bottom: 8px;
+    color: #3A160F;
+}
+
+.flavor-details p {
+    font-size: 14px;
+    color: #6B2E1A;
+    opacity: 0.85;
+}
+
+/* Smooth fade animation */
+.fade-in {
+    animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.live-price {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.final-price {
+    font-size: 24px;
+    font-weight: 600;
+    color: #3A160F;
+}
+
+#originalLine {
+    font-size: 14px;
+    color: #999;
+}
+.summary-page {
+    background: #FFF3F2;
+    min-height: 100vh;
+    padding: 40px;
+    position: relative;
+    overflow: auto;
+}
+
+.summary-wrapper {
+    max-width: 700px;
+    margin: auto;
+}
+
+.summary-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    max-height: 85vh;
+    overflow-y:auto;
+}
+
+.summary-block {
+    margin-bottom: 30px;
+}
+
+.summary-block h3 {
+    margin-bottom: 10px;
+    color: #3A160F;
+}
+
+.final-total {
+    font-size: 22px;
+    margin-top: 15px;
+    color: #3A160F;
+}
+
+.summary-swirl {
+    position: absolute;
+    width: 220px;
+    opacity: 0.05;
+    animation: float 12s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.swirl-a { top: 20%; left: 5%; }
+.swirl-b { bottom: 15%; right: 5%; }
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(8deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+/* ================= SUMMARY COMPACT ================= */
+
+.summary-page {
+    background: #FFF3F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.summary-wrapper {
+    width: 100%;
+    max-width: 750px;
+}
+
+.summary-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.summary-card h2 {
+    margin-bottom: 25px;
+    color: #3A160F;
+}
+
+.summary-block {
+    margin-bottom: 20px;
+}
+
+.summary-block h3 {
+    margin-bottom: 10px;
+    color: #3A160F;
+}
+
+/* Quantity + Pricing Row */
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.summary-qty label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.summary-qty input {
+    width: 90px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.summary-pricing p {
+    margin: 5px 0;
+}
+
+.final-total {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3A160F;
+}
+
+#distributionNote {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    resize: none;
+}
+.summary-card {
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.compact-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    align-items: center;
+}
+
+.compact-row input {
+    width: 70px;
+    padding: 6px;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #e5d0cc;
+    resize: none;
+    margin-top: 10px;
+}
