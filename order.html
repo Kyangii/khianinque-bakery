@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page">
+
+<img src="assets/swirl1.png" class="form-swirl swirl-a">
+<img src="assets/swirl2.png" class="form-swirl swirl-b">
+
+<div class="form-wrapper">
+    <h2>Customer Information</h2>
+
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <input type="text" id="facebook" placeholder="Facebook (optional)">
+    <input type="text" id="contact" placeholder="Contact Number" required>
+    <textarea id="note" placeholder="Additional Notes (optional)"></textarea>
+
+    <div class="align-right">
+        <button onclick="saveCustomer()" class="primary-btn">Next →</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
